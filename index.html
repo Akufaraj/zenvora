@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Zenvora Digital menyediakan jasa pembuatan website profesional, aplikasi mobile, desain UI/UX, dan solusi digital untuk membantu pertumbuhan bisnis.">
+  <meta name="theme-color" content="#0F172A">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Zenvora Digital — Turning Ideas Into Digital Growth.">
+  <meta property="og:description" content="Website profesional, aplikasi mobile, dan solusi digital yang dirancang sesuai kebutuhan bisnis Anda.">
+  <title>Zenvora Digital — Turning Ideas Into Digital Growth.</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Lewati ke konten</a>
+
+  <!-- ============ HEADER / NAVIGATION ============ -->
+  <header class="site-header" id="header">
+    <nav class="nav container" aria-label="Navigasi utama">
+      <a class="brand" href="#home" aria-label="zenvora.DIGITAL — kembali ke atas">
+        <img class="brand__icon" src="assets/images/brand-mark.svg" alt="" width="38" height="38">
+        <span class="brand__name">zenvora<span class="brand__dot">.</span><small>DIGITAL</small></span>
+      </a>
+
+      <ul class="nav__links" id="primaryMenu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li class="nav__links-cta">
+          <button class="btn btn--primary btn--block wa-link" type="button" data-wa-key="general">Konsultasi Gratis</button>
+        </li>
+      </ul>
+
+      <div class="nav__actions">
+        <button class="btn btn--primary btn--sm wa-link" type="button" data-wa-key="general">Konsultasi Gratis</button>
+        <button class="nav__toggle" id="menuToggle" type="button" aria-label="Buka menu navigasi" aria-controls="primaryMenu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero__ambient" aria-hidden="true"></div>
+      <div class="hero__grid" aria-hidden="true"></div>
+
+      <div class="hero__decor hero__decor--left" aria-hidden="true">
+        <div class="decor__glow"></div>
+        <div class="decor__ring decor__ring--outer"></div>
+        <div class="decor__ring decor__ring--middle"></div>
+        <div class="decor__ring decor__ring--inner"></div>
+        <div class="decor__core"></div>
+        <div class="decor__beam"></div>
+        <div class="decor__card decor__card--a">
+          <span class="decor__card-icon">🎨</span>
+          <span class="decor__card-text">Desain &amp; <b>pengembangan</b></span>
+        </div>
+        <div class="decor__spark decor__spark--1"></div>
+        <div class="decor__spark decor__spark--2"></div>
+      </div>
+
+      <div class="hero__decor hero__decor--right" aria-hidden="true">
+        <div class="decor__glow"></div>
+        <div class="decor__ring decor__ring--outer"></div>
+        <div class="decor__ring decor__ring--middle"></div>
+        <div class="decor__ring decor__ring--inner"></div>
+        <div class="decor__core"></div>
+        <div class="decor__beam"></div>
+        <div class="decor__card decor__card--b">
+          <span class="decor__card-icon">🖥️</span>
+          <span class="decor__card-text">Solusi web &amp; <b>mobile</b></span>
+        </div>
+        <div class="decor__spark decor__spark--1"></div>
+        <div class="decor__spark decor__spark--2"></div>
+      </div>
+
+      <div class="container hero__inner">
+        <a class="badge reveal" href="#services">
+          <span class="badge__pulse"></span>
+          Digital Solutions &amp; Development Studio
+          <span class="badge__arrow">→</span>
+        </a>
+
+        <h1 class="hero__title reveal" style="--delay:.06s">
+          Build Your Digital Presence. <span class="gradient-text">Grow Your Business.</span>
+        </h1>
+
+        <p class="hero__description reveal" style="--delay:.12s">
+          Kami membantu bisnis dan individu mengembangkan solusi digital melalui website profesional,
+          aplikasi mobile, dan layanan teknologi yang dirancang untuk mendukung pertumbuhan bisnis.
+        </p>
+
+        <div class="hero__actions reveal" style="--delay:.18s">
+          <button class="btn btn--primary btn--lg wa-link" type="button" data-wa-key="general">
+            Konsultasi Gratis
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <a class="btn btn--secondary btn--lg" href="#services">Lihat Layanan Kami</a>
+        </div>
+
+        <div class="hero__proof reveal" style="--delay:.24s" aria-label="Fokus layanan kami">
+          <span><i aria-hidden="true">🖥️</i> Websites</span>
+          <span class="hero__proof-divider" aria-hidden="true"></span>
+          <span><i aria-hidden="true">📱</i> Mobile Apps</span>
+          <span class="hero__proof-divider" aria-hidden="true"></span>
+          <span><i aria-hidden="true">🎨</i> UI/UX Design</span>
+          <span class="hero__proof-divider" aria-hidden="true"></span>
+          <span><i aria-hidden="true">⌘</i> Custom Systems</span>
+        </div>
+      </div>
+
+      <!-- ============ HERO SHOWCASE: WEBSITE + MOBILE MOCKUPS ============ -->
+      <div class="container showcase-wrap reveal" style="--delay:.3s">
+        <div class="showcase" id="showcase">
+          <div class="showcase__glow" aria-hidden="true"></div>
+
+          <div class="showcase__browser">
+            <div class="showcase__bar" aria-hidden="true">
+              <div class="showcase__dots"><i></i><i></i><i></i></div>
+              <div class="showcase__url"><span>⌁</span> zenvoradigital.com</div>
+              <div class="showcase__bar-icons"><i></i><i></i></div>
+            </div>
+
+            <div class="showcase__page" aria-hidden="true">
+              <div class="mini-nav">
+                <span class="mini-brand"><span class="mini-brand__mark">Z</span> Zenvora</span>
+                <span class="mini-links"><b>Home</b><span>About</span><span>Services</span><span>Contact</span></span>
+                <span class="mini-cta">Hubungi kami ↗</span>
+              </div>
+
+              <div class="mini-hero">
+                <div class="mini-hero__copy">
+                  <span class="mini-badge">Digital Studio</span>
+                  <h2>Website &amp; aplikasi untuk <em>pertumbuhan bisnis.</em></h2>
+                  <p>Dirancang untuk membantu bisnis berkembang di dunia digital.</p>
+                  <div class="mini-hero__actions">
+                    <span class="mini-btn">Mulai proyek</span>
+                    <span class="mini-btn mini-btn--ghost">Layanan kami</span>
+                  </div>
+                </div>
+
+                <div class="mini-hero__art">
+                  <div class="mini-art__ring"></div>
+                  <div class="mini-art__ring mini-art__ring--two"></div>
+                  <div class="mini-art__card">
+                    <div class="mini-art__head"><i></i><i></i><i></i></div>
+                    <div class="mini-code"><span>const</span> growth = build({<br>&nbsp;&nbsp;design: <b>"thoughtful"</b>,<br>&nbsp;&nbsp;code: <b>"reliable"</b><br>});</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mini-tiles">
+                <div><span>🖥️</span><b>Website</b><small>Desain &amp; pengembangan</small></div>
+                <div><span>📱</span><b>Mobile App</b><small>iOS &amp; Android</small></div>
+                <div><span>🎨</span><b>UI/UX</b><small>Jelas &amp; intuitif</small></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="showcase__phone" aria-hidden="true">
+            <div class="phone__screen">
+              <div class="phone__top"><span>9:41</span><span>▮▮▮</span></div>
+              <div class="phone__head"><span class="phone__avatar">ZD</span><span>Zenvora<small>Pengalaman mobile</small></span></div>
+              <h3>Pantau proyek Anda dengan mudah.</h3>
+              <div class="phone__card">
+                <span>Pratinjau desain</span>
+                <div class="phone__chart"><i style="--h:42%"></i><i style="--h:58%"></i><i style="--h:48%"></i><i style="--h:76%"></i><i style="--h:64%"></i><i style="--h:92%"></i></div>
+              </div>
+              <div class="phone__list">
+                <div><span class="phone__dot phone__dot--v"></span><span>Konsultasi</span><b>Selesai</b></div>
+                <div><span class="phone__dot phone__dot--b"></span><span>Desain</span><b>Berjalan</b></div>
+                <div><span class="phone__dot"></span><span>Pengembangan</span><b>Berikutnya</b></div>
+              </div>
+              <div class="phone__tabs"><span>⌂</span><span>◫</span><span>✦</span><span>♙</span></div>
+            </div>
+          </div>
+
+          <div class="showcase__tag showcase__tag--1" aria-hidden="true">🎨 UI/UX Design</div>
+          <div class="showcase__tag showcase__tag--2" aria-hidden="true">⌘ Clean Code</div>
+          <div class="showcase__tag showcase__tag--3" aria-hidden="true">📈 For Growth</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="about__grid">
+          <div class="about__copy reveal">
+            <p class="eyebrow"><span class="eyebrow__line"></span> About Zenvora Digital</p>
+            <h2 class="section-title">Your Digital Partner for <span class="gradient-text">Business Growth.</span></h2>
+            <p class="section-lead">
+              Di era digital, memiliki kehadiran online yang profesional menjadi salah satu faktor
+              penting dalam mengembangkan bisnis.
+            </p>
+            <p class="about__extra">
+              Zenvora Digital hadir untuk membantu mewujudkan kebutuhan digital melalui pengembangan
+              website, aplikasi mobile, desain antarmuka, dan solusi teknologi yang disesuaikan
+              dengan tujuan bisnis.
+            </p>
+          </div>
+
+        </div>
+
+        <div class="values stagger">
+          <article class="value-card reveal">
+            <span class="value-card__num">01</span>
+            <div><h3>Innovation</h3><p>Menghadirkan pendekatan dan teknologi modern untuk menjawab kebutuhan digital.</p></div>
+          </article>
+          <article class="value-card reveal">
+            <span class="value-card__num">02</span>
+            <div><h3>Quality</h3><p>Mengutamakan kualitas desain, fungsionalitas, dan performa pada setiap pengembangan.</p></div>
+          </article>
+          <article class="value-card reveal">
+            <span class="value-card__num">03</span>
+            <div><h3>Collaboration</h3><p>Membangun komunikasi dan kerja sama yang baik agar hasil sesuai dengan kebutuhan klien.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow eyebrow--center"><span class="eyebrow__line"></span> Our Services <span class="eyebrow__line"></span></p>
+          <h2 class="section-title">Digital Solutions for <span class="gradient-text">Your Business.</span></h2>
+          <p class="section-lead">Kami menyediakan berbagai layanan digital untuk membantu bisnis membangun, mengembangkan, dan mengoptimalkan kehadiran digitalnya.</p>
+        </div>
+
+        <div class="services__grid stagger">
+          <article class="service-card reveal">
+            <span class="service-card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </span>
+            <h3>Website Development</h3>
+            <p>Menyediakan jasa pembuatan website profesional, modern, responsif, dan sesuai kebutuhan bisnis.</p>
+            <ul><li>Company Profile Website</li><li>Landing Page</li><li>Business Website</li><li>Personal Portfolio</li><li>E-Commerce Website</li></ul>
+            <button class="service-card__link wa-link" type="button" data-wa-key="service" data-service="Website Development">Konsultasi layanan ini →</button>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__icon service-card__icon--blue">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>
+            </span>
+            <h3>Mobile App Development</h3>
+            <p>Mengembangkan aplikasi mobile untuk mendukung kebutuhan operasional dan pelayanan bisnis.</p>
+            <ul><li>Android Application</li><li>iOS Application</li><li>Business Application</li><li>Custom Mobile App</li></ul>
+            <button class="service-card__link wa-link" type="button" data-wa-key="service" data-service="Mobile App Development">Konsultasi layanan ini →</button>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__icon service-card__icon--pink">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/></svg>
+            </span>
+            <h3>UI/UX Design</h3>
+            <p>Merancang tampilan dan pengalaman pengguna yang modern, menarik, serta mudah digunakan.</p>
+            <ul><li>Website UI Design</li><li>Mobile App UI Design</li><li>Wireframe</li><li>Prototyping</li><li>User Experience Design</li></ul>
+            <button class="service-card__link wa-link" type="button" data-wa-key="service" data-service="UI/UX Design">Konsultasi layanan ini →</button>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__icon service-card__icon--cyan">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 4l-4 16"/></svg>
+            </span>
+            <h3>Custom Digital Solutions</h3>
+            <p>Mengembangkan sistem digital berdasarkan kebutuhan dan permasalahan bisnis.</p>
+            <ul><li>Information Systems</li><li>Business Dashboard</li><li>Management Systems</li><li>Custom Web Applications</li><li>Digital Automation</li></ul>
+            <button class="service-card__link wa-link" type="button" data-wa-key="service" data-service="Custom Digital Solutions">Konsultasi layanan ini →</button>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__icon service-card__icon--green">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 11h9.8l2.3-8H6"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
+            </span>
+            <h3>E-Commerce Solutions</h3>
+            <p>Membangun platform toko online untuk membantu bisnis memasarkan dan menjual produk secara digital.</p>
+            <ul><li>Online Store</li><li>Product Management</li><li>Shopping Cart</li><li>Order Management</li><li>Payment Integration</li></ul>
+            <button class="service-card__link wa-link" type="button" data-wa-key="service" data-service="E-Commerce Solutions">Konsultasi layanan ini →</button>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__icon service-card__icon--orange">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15.5A3.5 3.5 0 1 0 12 8.5a3.5 3.5 0 0 0 0 7Z"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-2.8 2.8-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.6v.2h-4v-.2a1.7 1.7 0 0 0-1-1.6 1.7 1.7 0 0 0-1.9.3l-.1.1L4.2 17l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.6-1H3v-4h.2a1.7 1.7 0 0 0 1.6-1 1.7 1.7 0 0 0-.3-1.9L4.4 7 7.2 4.2l.1.1a1.7 1.7 0 0 0 1.9.3 1.7 1.7 0 0 0 1-1.6V3h4v.2a1.7 1.7 0 0 0 1 1.6 1.7 1.7 0 0 0 1.9-.3l.1-.1L19.8 7l-.1.1a1.7 1.7 0 0 0-.3 1.9 1.7 1.7 0 0 0 1.6 1h.2v4h-.2a1.7 1.7 0 0 0-1.6 1Z"/></svg>
+            </span>
+            <h3>Maintenance &amp; Support</h3>
+            <p>Menyediakan dukungan teknis dan pemeliharaan agar website atau aplikasi tetap berjalan dengan baik.</p>
+            <ul><li>Website Maintenance</li><li>Bug Fixing</li><li>Performance Optimization</li><li>Technical Support</li><li>Feature Updates</li></ul>
+            <button class="service-card__link wa-link" type="button" data-wa-key="service" data-service="Maintenance &amp; Support">Konsultasi layanan ini →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS / PORTFOLIO ============
+         DINONAKTIFKAN SEMENTARA.
+         Bagian ini sengaja disembunyikan karena belum ada project nyata yang siap dipublikasikan.
+         Untuk mengaktifkan kembali: hapus atribut `hidden` pada <section> di bawah,
+         lalu tambahkan kembali menu Projects di navbar dan observer di js/script.js.
+         Seluruh markup, filter, dan modal sengaja dipertahankan.
+    -->
+    <section class="section projects" id="projects" hidden>
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow eyebrow--center"><span class="eyebrow__line"></span> Portfolio <span class="eyebrow__line"></span></p>
+          <h2 class="section-title">Selected <span class="gradient-text">Projects.</span></h2>
+          <p class="section-lead">Explore some of our digital projects and creative solutions.</p>
+          <p class="section-disclaimer">These are concept demonstrations created to showcase our design and development approach — not live client projects.</p>
+        </div>
+
+        <div class="project-filters reveal" role="group" aria-label="Filter projects by category">
+          <button type="button" class="is-active" data-filter="all" aria-pressed="true">All Concepts</button>
+          <button type="button" data-filter="website" aria-pressed="false">Website</button>
+          <button type="button" data-filter="mobile" aria-pressed="false">Mobile App</button>
+          <button type="button" data-filter="uiux" aria-pressed="false">UI/UX Design</button>
+          <button type="button" data-filter="system" aria-pressed="false">Digital System</button>
+          <button type="button" data-filter="ecommerce" aria-pressed="false">E-Commerce</button>
+        </div>
+        <p class="project-count" id="projectCount" aria-live="polite">Showing 6 concept projects</p>
+
+        <div class="projects__grid stagger" id="projectGrid">
+          <article class="project-card reveal" data-category="website"
+            data-title="Business Website Concept"
+            data-category-label="Website"
+            data-description="A modern company profile website concept with a clear service structure, strong visual hierarchy, and a conversion-focused contact flow."
+            data-tech="HTML5, CSS3, JavaScript, Responsive Design">
+            <div class="project-card__visual project-card__visual--web" aria-hidden="true">
+              <div class="pmock-browser"><div class="pmock-browser__bar"><i></i><i></i><i></i></div>
+                <div class="pmock-web"><span class="pmock-nav"></span><h4>Modern digital presence</h4><div class="pmock-line"></div><div class="pmock-line pmock-line--short"></div><div class="pmock-cta"></div>
+                  <div class="pmock-blocks"><i></i><i></i><i></i></div>
+                </div>
+              </div>
+              <span class="project-card__badge">Concept</span>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta"><span>Website</span><span>Concept project</span></div>
+              <h3>Business Website Concept</h3>
+              <p>A modern company profile website concept with clear messaging and a conversion-focused contact flow.</p>
+              <div class="project-card__tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+              <button type="button" class="project-card__link" data-project-open>View Concept →</button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="ecommerce"
+            data-title="E-Commerce Store Concept"
+            data-category-label="E-Commerce"
+            data-description="A clean online storefront concept focused on product discovery, simple browsing, and a smooth path from product to checkout."
+            data-tech="UI Design, Frontend, Product Grid, Checkout Flow">
+            <div class="project-card__visual project-card__visual--shop" aria-hidden="true">
+              <div class="pmock-shop"><div class="pmock-shop__head"><span>Storefront</span><span>◉</span></div>
+                <div class="pmock-products"><i></i><i></i><i></i><i></i></div><div class="pmock-cart">Add to cart →</div>
+              </div>
+              <span class="project-card__badge">Concept</span>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta"><span>E-Commerce</span><span>Concept project</span></div>
+              <h3>E-Commerce Store Concept</h3>
+              <p>A clean online storefront concept focused on product discovery and a smooth checkout journey.</p>
+              <div class="project-card__tags"><span>UI Design</span><span>Frontend</span><span>Checkout</span></div>
+              <button type="button" class="project-card__link" data-project-open>View Concept →</button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="mobile"
+            data-title="Mobile Application Concept"
+            data-category-label="Mobile Application"
+            data-description="A mobile application concept designed around simple navigation, readable content, and everyday task support for business users."
+            data-tech="UI/UX Design, Mobile Layout, Prototyping">
+            <div class="project-card__visual project-card__visual--app" aria-hidden="true">
+              <div class="pmock-phone pmock-phone--back"></div>
+              <div class="pmock-phone pmock-phone--front"><div class="pmock-phone__screen"><span>9:41</span><h4>App dashboard</h4><div class="pmock-app-card"></div><div class="pmock-app-rows"><i></i><i></i><i></i></div></div></div>
+              <span class="project-card__badge">Concept</span>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta"><span>Mobile App</span><span>Concept project</span></div>
+              <h3>Mobile Application Concept</h3>
+              <p>A mobile app concept built around simple navigation, readable content, and everyday task support.</p>
+              <div class="project-card__tags"><span>UI/UX</span><span>Mobile</span><span>Prototype</span></div>
+              <button type="button" class="project-card__link" data-project-open>View Concept →</button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="uiux"
+            data-title="UI/UX Design System Concept"
+            data-category-label="UI/UX Design"
+            data-description="A design system concept exploring consistent components, balanced spacing, and a reusable visual language for digital products."
+            data-tech="Wireframing, Design System, Prototyping, Color Tokens">
+            <div class="project-card__visual project-card__visual--ui" aria-hidden="true">
+              <div class="pmock-wire"><div class="pmock-wire__sidebar"></div><div class="pmock-wire__main"><i></i><i></i><div class="pmock-wire__box"></div></div></div>
+              <div class="pmock-swatches"><i></i><i></i><i></i></div>
+              <span class="project-card__badge">Concept</span>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta"><span>UI/UX Design</span><span>Concept project</span></div>
+              <h3>UI/UX Design System Concept</h3>
+              <p>A design system concept exploring consistent components, balanced spacing, and reusable patterns.</p>
+              <div class="project-card__tags"><span>Wireframe</span><span>Design System</span><span>Prototype</span></div>
+              <button type="button" class="project-card__link" data-project-open>View Concept →</button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="system"
+            data-title="Business Management System Concept"
+            data-category-label="Digital System"
+            data-description="A business management system concept with a structured dashboard, activity overview, and clear data presentation for daily operations."
+            data-tech="Dashboard UI, Data Tables, Information Architecture">
+            <div class="project-card__visual project-card__visual--system" aria-hidden="true">
+              <div class="pmock-dash"><div class="pmock-dash__side"></div><div class="pmock-dash__body"><div class="pmock-dash__row"></div><div class="pmock-dash__cards"><i></i><i></i><i></i></div><div class="pmock-dash__chart"><b style="--h:45%"></b><b style="--h:68%"></b><b style="--h:52%"></b><b style="--h:86%"></b><b style="--h:72%"></b><b style="--h:96%"></b></div></div></div>
+              <span class="project-card__badge">Concept</span>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta"><span>Digital System</span><span>Concept project</span></div>
+              <h3>Business Management System Concept</h3>
+              <p>A management system concept with structured dashboards and clear data presentation for daily operations.</p>
+              <div class="project-card__tags"><span>Dashboard</span><span>Data Table</span><span>UI Design</span></div>
+              <button type="button" class="project-card__link" data-project-open>View Concept →</button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="website"
+            data-title="Product Landing Page Concept"
+            data-category-label="Website"
+            data-description="A focused landing page concept that communicates a single value proposition clearly and guides visitors toward one primary action."
+            data-tech="Landing Page, Responsive Layout, Copy Structure">
+            <div class="project-card__visual project-card__visual--landing" aria-hidden="true">
+              <div class="pmock-landing"><span class="pmock-landing__pill"></span><h4>Ideas into growth</h4><div class="pmock-landing__lines"><i></i><i></i></div><div class="pmock-landing__btn"></div><div class="pmock-landing__shape"></div></div>
+              <span class="project-card__badge">Concept</span>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta"><span>Website</span><span>Concept project</span></div>
+              <h3>Product Landing Page Concept</h3>
+              <p>A focused landing page concept with a single clear message and one primary action for visitors.</p>
+              <div class="project-card__tags"><span>Landing Page</span><span>Responsive</span><span>UI Design</span></div>
+              <button type="button" class="project-card__link" data-project-open>View Concept →</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects__footer reveal">
+          <p>Have a project of your own? Let's design a solution around your goals.</p>
+          <a class="btn btn--outline" href="#contact">Start a Similar Project ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ OUR PROCESS ============ -->
+    <section class="section process" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow eyebrow--center"><span class="eyebrow__line"></span> How We Work <span class="eyebrow__line"></span></p>
+          <h2 class="section-title">From Idea to <span class="gradient-text">Digital Reality.</span></h2>
+          <p class="section-lead">Kami menerapkan proses kerja yang terstruktur agar setiap kebutuhan klien dapat dipahami dan dikembangkan dengan baik.</p>
+        </div>
+
+        <div class="process__list">
+          <article class="process-step reveal">
+            <span class="process-step__num">01</span>
+            <h3>Consultation</h3>
+            <p>Diskusi awal untuk memahami kebutuhan, tujuan, dan konsep proyek.</p>
+          </article>
+          <article class="process-step reveal" style="--delay:.08s">
+            <span class="process-step__num">02</span>
+            <h3>Planning &amp; Design</h3>
+            <p>Menyusun perencanaan, struktur halaman, user flow, dan desain antarmuka.</p>
+          </article>
+          <article class="process-step reveal" style="--delay:.16s">
+            <span class="process-step__num">03</span>
+            <h3>Development</h3>
+            <p>Mengembangkan website atau aplikasi berdasarkan desain dan kebutuhan yang telah disepakati.</p>
+          </article>
+          <article class="process-step reveal" style="--delay:.24s">
+            <span class="process-step__num">04</span>
+            <h3>Testing &amp; Launch</h3>
+            <p>Melakukan pengujian untuk memastikan website atau aplikasi berjalan dengan baik sebelum diluncurkan.</p>
+          </article>
+          <article class="process-step reveal" style="--delay:.32s">
+            <span class="process-step__num">05</span>
+            <h3>Support &amp; Maintenance</h3>
+            <p>Memberikan dukungan teknis dan pemeliharaan sesuai kesepakatan layanan.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHY CHOOSE US ============ -->
+    <section class="section why" id="why">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow eyebrow--center"><span class="eyebrow__line"></span> Why Us <span class="eyebrow__line"></span></p>
+          <h2 class="section-title">Why Work With <span class="gradient-text">Zenvora Digital?</span></h2>
+        </div>
+
+        <div class="why__grid stagger">
+          <article class="why-card reveal">
+            <span class="why-card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>
+            </span>
+            <h3>Tailored Solutions</h3>
+            <p>Setiap proyek dikembangkan berdasarkan tujuan, kebutuhan, dan permintaan klien.</p>
+          </article>
+          <article class="why-card reveal">
+            <span class="why-card__icon why-card__icon--blue">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg>
+            </span>
+            <h3>Modern Technology</h3>
+            <p>Kami menggunakan teknologi yang sesuai untuk menghasilkan solusi digital yang andal.</p>
+          </article>
+          <article class="why-card reveal">
+            <span class="why-card__icon why-card__icon--pink">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+            </span>
+            <h3>User-Focused Design</h3>
+            <p>Kami mengutamakan antarmuka yang intuitif dan pengalaman pengguna yang nyaman.</p>
+          </article>
+          <article class="why-card reveal">
+            <span class="why-card__icon why-card__icon--green">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l2-2a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7.5-.5l-2 2a5 5 0 0 0 7 7l1-1"/></svg>
+            </span>
+            <h3>Collaborative Partnership</h3>
+            <p>Komunikasi yang jelas dan kolaborasi yang baik kami jaga selama proses pengerjaan.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow eyebrow--center"><span class="eyebrow__line"></span> Testimonials <span class="eyebrow__line"></span></p>
+          <h2 class="section-title">What Our <span class="gradient-text">Clients Say.</span></h2>
+        </div>
+
+        <div class="testimonials__empty reveal">
+          <span class="testimonials__quote" aria-hidden="true">“</span>
+          <span class="testimonials__status">Coming soon</span>
+          <h3>Client testimonials coming soon.</h3>
+          <p>
+            Kami tidak menampilkan ulasan palsu. Ruang ini disiapkan untuk masukan asli dari klien
+            dan proyek yang benar-benar telah selesai dikerjakan.
+          </p>
+          <a class="btn btn--outline" href="#contact">Konsultasi dengan kami →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRICING / WEBSITE PACKAGES ============ -->
+    <section class="section pricing" id="pricing">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow eyebrow--center"><span class="eyebrow__line"></span> Simple &amp; Transparent Pricing <span class="eyebrow__line"></span></p>
+          <h2 class="section-title">Choose the Right Solution for <span class="gradient-text">Your Business.</span></h2>
+          <p class="section-lead">Kami menyediakan pilihan paket pembuatan website yang dapat disesuaikan dengan kebutuhan bisnis. Pilih paket yang sesuai atau konsultasikan kebutuhan website Anda untuk mendapatkan penawaran yang tepat.</p>
+        </div>
+
+        <div class="pricing__grid stagger">
+          <article class="price-card reveal">
+            <header><h3>Basic</h3><p>Cocok untuk individu, UMKM, dan bisnis kecil yang ingin mulai membangun kehadiran digital secara profesional.</p></header>
+
+            <div class="hosting-options" role="group" aria-label="Pilihan hosting Paket Basic">
+              <button class="hosting-option is-active" type="button" data-hosting="no" data-price="Rp299.000" aria-pressed="true">
+                <span>No Hosting</span><strong>Rp299.000</strong>
+              </button>
+              <button class="hosting-option" type="button" data-hosting="with" data-price="Rp499.000" aria-pressed="false">
+                <span>With Hosting</span><strong>Rp499.000</strong>
+              </button>
+            </div>
+            <p class="hosting-note">Paket No Hosting tidak termasuk layanan hosting. Paket With Hosting sudah termasuk hosting sesuai spesifikasi dan durasi yang disepakati.</p>
+
+            <button class="btn btn--outline btn--block wa-link" type="button" data-wa-key="package" data-package="Basic" data-hosting="no" data-price="Rp299.000">Pilih Paket Basic</button>
+
+            <ul class="price-card__list">
+              <li>Website landing page sederhana.</li>
+              <li>Desain responsif.</li>
+              <li>Tampilan modern dan profesional.</li>
+              <li>Informasi bisnis dan layanan.</li>
+              <li>Tombol kontak WhatsApp.</li>
+              <li>Basic SEO setup.</li>
+            </ul>
+          </article>
+
+          <article class="price-card price-card--featured reveal">
+            <span class="price-card__ribbon">Recommended</span>
+            <header><h3>Professional</h3><p>Cocok untuk bisnis yang membutuhkan website lebih lengkap dengan halaman dan fitur tambahan untuk mendukung aktivitas bisnis.</p></header>
+
+            <div class="hosting-options" role="group" aria-label="Pilihan hosting Paket Professional">
+              <button class="hosting-option is-active" type="button" data-hosting="no" data-price="Rp599.000" aria-pressed="true">
+                <span>No Hosting</span><strong>Rp799.000</strong>
+              </button>
+              <button class="hosting-option" type="button" data-hosting="with" data-price="Rp799.000" aria-pressed="false">
+                <span>With Hosting</span><strong>Rp899.000</strong>
+              </button>
+            </div>
+            <p class="hosting-note">Paket No Hosting tidak termasuk layanan hosting. Paket With Hosting sudah termasuk hosting sesuai spesifikasi dan durasi yang disepakati.</p>
+
+            <button class="btn btn--primary btn--block wa-link" type="button" data-wa-key="package" data-package="Professional" data-hosting="no" data-price="Rp599.000">Pilih Paket Professional</button>
+
+            <ul class="price-card__list">
+              <li>Website multi-section atau multi-page sederhana.</li>
+              <li>Custom UI design.</li>
+              <li>Responsive design.</li>
+              <li>Halaman informasi bisnis.</li>
+              <li>Integrasi WhatsApp.</li>
+              <li>Contact form.</li>
+              <li>Basic SEO optimization.</li>
+              <li>Performance optimization.</li>
+            </ul>
+          </article>
+
+          <article class="price-card reveal">
+            <header><h3>Custom Solution</h3><p>Untuk kebutuhan website, aplikasi mobile, sistem informasi, atau solusi digital dengan fitur dan spesifikasi khusus.</p></header>
+
+            <div class="price-card__price price-card__price--custom">Custom Pricing</div>
+            <p class="hosting-note">Harga disesuaikan dengan kebutuhan dan spesifikasi proyek.</p>
+
+            <button class="btn btn--outline btn--block wa-link" type="button" data-wa-key="custom">Konsultasi Custom</button>
+            <p class="price-card__hint">Hubungi Admin via WhatsApp untuk mendiskusikan kebutuhan Anda.</p>
+
+            <ul class="price-card__list">
+              <li>Custom Website Development.</li>
+              <li>Mobile App Development.</li>
+              <li>Custom Information Systems.</li>
+              <li>Database Integration.</li>
+              <li>API Integration.</li>
+              <li>Custom Features.</li>
+              <li>Consultation &amp; Development.</li>
+            </ul>
+          </article>
+        </div>
+
+        <p class="pricing__note reveal">Harga di atas berlaku untuk paket website. Spesifikasi dan durasi hosting disepakati lebih lanjut. Untuk aplikasi mobile dan sistem digital, silakan konsultasikan kebutuhan Anda.</p>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="container contact__grid">
+        <div class="contact__info reveal">
+          <p class="eyebrow"><span class="eyebrow__line"></span> Let's Discuss Your Project. <span class="eyebrow__line"></span></p>
+          <h2 class="section-title">Have an Idea? <span class="gradient-text">Let's Make It Happen.</span></h2>
+          <p class="section-lead">Punya ide atau membutuhkan website dan solusi digital untuk bisnis Anda? Hubungi kami dan diskusikan kebutuhan proyek Anda bersama Zenvora Digital.</p>
+
+          <ul class="contact__details">
+            <li>
+              <span class="contact__icon contact__icon--wa" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+              </span>
+              <div class="contact__detail-text">
+                <small>WhatsApp</small>
+                <strong data-whatsapp-label>Belum dikonfigurasi</strong>
+              </div>
+            </li>
+            <li>
+              <span class="contact__icon contact__icon--mail" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+              </span>
+              <div class="contact__detail-text">
+                <small>Email</small>
+                <span data-contact-email>Belum dikonfigurasi</span>
+              </div>
+            </li>
+            <li>
+              <span class="contact__icon contact__icon--ig" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm7.846-10.405a1.441 1.441 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0z"/></svg>
+              </span>
+              <div class="contact__detail-text">
+                <small>Instagram</small>
+                <span data-social-slot="instagram" data-label="Instagram">Belum dikonfigurasi</span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="contact__socials" aria-label="Tautan sosial">
+            <!-- <span class="social-chip social-chip--instagram" data-social-slot="instagram" data-short="ig" data-label="Instagram" title="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm7.846-10.405a1.441 1.441 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0z"/></svg>
+            </span> -->
+          </div>
+        </div>
+
+        <div class="contact__card reveal" style="--delay:.12s">
+          <!-- <span class="contact__card-icon" aria-hidden="true">✦</span> -->
+          <h3>Konsultasi Gratis via WhatsApp</h3>
+          <p>Ceritakan kebutuhan digital Anda. Kami akan mendiskusikan solusi yang paling sesuai untuk bisnis Anda.</p>
+          <button class="btn btn--primary btn--block btn--lg wa-link" type="button" data-wa-key="general">Konsultasi Gratis via WhatsApp</button>
+          <p class="form__status" id="waStatus" role="status" aria-live="polite" hidden></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="brand" href="#home" aria-label="zenvora.DIGITAL — kembali ke atas">
+            <img class="brand__icon" src="assets/images/brand-mark.svg" alt="" width="36" height="36">
+            <span class="brand__name">zenvora<span class="brand__dot">.</span><small>DIGITAL</small></span>
+          </a>
+          <p>Studio solusi digital yang membantu bisnis membangun website profesional, aplikasi mobile, dan solusi teknologi sesuai kebutuhan.</p>
+          <div class="footer__socials" aria-label="Tautan sosial">
+            <!-- <span class="social-chip social-chip--instagram" data-social-slot="instagram" data-short="ig" data-label="Instagram" title="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm7.846-10.405a1.441 1.441 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0z"/></svg>
+            </span> -->
+          </div>
+        </div>
+
+        <div class="footer__links">
+          <div>
+            <h3>Navigation</h3>
+            <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a>
+            <a href="#process">Process</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a>
+          </div>
+          <div>
+            <h3>Services</h3>
+            <a href="#services">Website Development</a><a href="#services">Mobile App Development</a>
+            <a href="#services">UI/UX Design</a><a href="#services">Custom Digital Solutions</a>
+            <a href="#services">E-Commerce Solutions</a><a href="#services">Maintenance &amp; Support</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> Zenvora Digital. All rights reserved.</p>
+        <p>Build Digital. Grow Business. <span aria-hidden="true"></span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project concept detail dialog — dipertahankan untuk portfolio yang dinonaktifkan sementara -->
+  <dialog class="modal" id="projectModal" aria-labelledby="modalTitle">
+    <div class="modal__inner">
+      <button class="modal__close" id="modalClose" type="button" aria-label="Tutup detail proyek">×</button>
+      <span class="modal__badge" id="modalCategory">Concept project</span>
+      <h3 id="modalTitle">Project concept</h3>
+      <p id="modalDescription"></p>
+      <div class="modal__tags" id="modalTech"></div>
+      <p class="modal__note">This is a demonstration concept created to show our approach. It is not a live client project.</p>
+      <a class="btn btn--primary" href="#contact" id="modalCta">Diskusikan proyek serupa →</a>
+    </div>
+  </dialog>
+
+  <div class="toast" id="waToast" role="status" aria-live="polite" hidden></div>
+  <button class="to-top" id="toTop" type="button" aria-label="Kembali ke atas">↑</button>
+  <script src="js/script.js"></script>
+</body>
+</html>
