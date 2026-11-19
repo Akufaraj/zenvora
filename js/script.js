@@ -46,7 +46,11 @@
     general: "Halo Zenvora Digital, saya ingin berkonsultasi mengenai kebutuhan layanan digital.",
     service: (service) => `Halo Zenvora Digital, saya ingin berkonsultasi mengenai layanan ${service}.`,
     package: (pkg, hosting, price) => {
-      const hostingText = hosting === "with" ? "dengan Hosting" : "tanpa Hosting";
+      const hostingText = {
+        no: "tanpa Hosting",
+        with: "dengan Hosting by Netlify",
+        domain: "dengan Hosting by Netlify dan Custom Domain"
+      }[hosting] || "tanpa Hosting";
       const closing = pkg === "Professional"
         ? "Saya ingin mengetahui detail layanan dan proses pengerjaannya."
         : "Saya ingin konsultasi lebih lanjut mengenai layanan tersebut.";

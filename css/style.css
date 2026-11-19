@@ -1010,12 +1010,17 @@ button { cursor: pointer; }
   text-align: left;
   transition: border-color 0.25s, background 0.25s, color 0.25s, box-shadow 0.25s;
 }
-.hosting-option span { font-weight: 600; }
+.hosting-option__name { font-weight: 600; }
+.hosting-option__price { display: inline-flex; flex-direction: column; align-items: flex-end; gap: 2px; flex-shrink: 0; }
+.hosting-option__old { display: inline-flex; align-items: center; gap: 5px; color: var(--muted-dim); font-size: 10px; line-height: 1.2; }
+.hosting-option__old em { color: #6EE7B7; font-size: 8.5px; font-style: normal; font-weight: 700; letter-spacing: 0.1em; }
+.hosting-option__old s { font-size: 10.5px; text-decoration-thickness: 1px; }
 .hosting-option strong {
-  color: var(--text);
+  color: var(--highlight);
   font-family: "Space Grotesk", sans-serif;
   font-size: 14.5px;
   font-weight: 700;
+  line-height: 1.2;
   white-space: nowrap;
 }
 .hosting-option:hover { border-color: var(--border-glow); background: rgba(124, 58, 237, 0.1); }
@@ -1025,7 +1030,7 @@ button { cursor: pointer; }
   color: var(--text);
   box-shadow: inset 0 0 0 1px rgba(124, 58, 237, 0.18);
 }
-.hosting-option.is-active span::before { content: "✓ "; color: var(--accent-2); }
+.hosting-option.is-active .hosting-option__name::before { content: "✓ "; color: var(--accent-2); }
 .hosting-option:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; }
 .hosting-note { margin-top: 11px; color: var(--muted-dim); font-size: 11px; line-height: 1.65; }
 .price-card .btn--block { margin-top: 18px; }

@@ -45,16 +45,16 @@ Semua CTA WhatsApp memakai satu helper `buildWhatsAppUrl()` dan pesan yang diatu
 | --- | --- |
 | Navbar, Hero, Contact | `Halo Zenvora Digital, saya ingin berkonsultasi mengenai kebutuhan layanan digital.` |
 | Kartu layanan | `Halo Zenvora Digital, saya ingin berkonsultasi mengenai layanan <nama layanan>.` |
-| Pilih Paket Basic / Professional | Nama paket, opsi hosting (tanpa/dengan), dan harga sesuai pilihan. |
+| Pilih Paket Basic / Professional | Nama paket, opsi hosting (tanpa hosting / By Netlify / dengan custom domain), dan harga diskon sesuai pilihan. |
 | Konsultasi Custom | `Halo Zenvora Digital, saya ingin berkonsultasi mengenai kebutuhan custom digital solution.` |
 
 ## Pricing & opsi hosting
 
-- Basic: **Rp299.000** (No Hosting) / **Rp499.000** (With Hosting)
-- Professional: **Rp599.000** (No Hosting) / **Rp799.000** (With Hosting)
-- Custom Solution: **Custom Pricing**
+- Basic (free maintenance 3 bulan): ~~Rp299.000~~ **Rp249.000** (No Hosting) / ~~Rp499.000~~ **Rp449.000** (With Hosting by Netlify) / **Rp599.000** (With Hosting and Custom Domain)
+- Professional (free maintenance 1 tahun): ~~Rp599.000~~ **Rp549.000** (No Hosting) / ~~Rp799.000~~ **Rp749.000** (With Hosting by Netlify) / **Rp999.000** (With Hosting and Custom Domain)
+- Custom Solution: **Custom Pricing** — termasuk free domain dan free maintenance 1 tahun
 
-Klik opsi hosting pada kartu harga untuk mengubah pesan WhatsApp yang dikirim tombol CTA. Teks harga juga dapat diubah lewat atribut `data-price` pada `.hosting-option` dan tombol `.wa-link` di `index.html`. Spesifikasi dan durasi hosting tidak ditentukan di halaman — dibahas saat konsultasi.
+Harga lama ditampilkan tercoret sebagai penanda diskon. Klik opsi hosting pada kartu harga untuk mengubah pesan WhatsApp yang dikirim tombol CTA. Harga final (setelah diskon) dibaca dari atribut `data-price` pada `.hosting-option` dan tombol `.wa-link` di `index.html`, sehingga pesan WhatsApp selalu memakai harga aktif. Spesifikasi dan durasi hosting tidak ditentukan di halaman — dibahas saat konsultasi.
 
 ## Portfolio
 
