@@ -749,24 +749,25 @@ button { cursor: pointer; }
 .service-card::after { content: ""; position: absolute; inset: auto -40% -70% -40%; height: 150px; background: radial-gradient(ellipse at center, rgba(124, 58, 237, 0.18), transparent 70%); opacity: 0; transition: opacity 0.35s; }
 .service-card:hover { transform: translateY(-7px); border-color: var(--border-glow); box-shadow: 0 24px 50px -28px rgba(124, 58, 237, 0.7); }
 .service-card:hover::after { opacity: 1; }
-.service-card__icon {
+/* Ikon dan judul dalam satu baris agar komposisi kartu rapi */
+.service-card__head, .why-card__head { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; }
+.service-card__head h3, .why-card__head h3 { margin: 0; }
+
+.service-card__icon,
+.why-card__icon {
   display: grid;
   place-items: center;
-  width: 48px;
-  height: 48px;
-  margin-bottom: 20px;
-  border-radius: 14px;
-  background: linear-gradient(135deg, rgba(124, 58, 237, 0.3), rgba(109, 40, 217, 0.08));
-  border: 1px solid rgba(124, 58, 237, 0.32);
+  flex: 0 0 auto;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: rgba(124, 58, 237, 0.12);
+  border: 1px solid rgba(167, 139, 250, 0.24);
   color: var(--highlight);
 }
-.service-card__icon--blue { background: linear-gradient(135deg, rgba(59, 130, 246, 0.26), rgba(30, 64, 175, 0.08)); border-color: rgba(96, 165, 250, 0.3); color: #93C5FD; }
-.service-card__icon--pink { background: linear-gradient(135deg, rgba(244, 114, 182, 0.22), rgba(190, 24, 93, 0.08)); border-color: rgba(244, 114, 182, 0.28); color: #F9A8D4; }
-.service-card__icon--cyan { background: linear-gradient(135deg, rgba(77, 216, 255, 0.18), rgba(14, 116, 144, 0.08)); border-color: rgba(77, 216, 255, 0.26); color: #A5F3FC; }
-.service-card__icon--green { background: linear-gradient(135deg, rgba(52, 211, 153, 0.2), rgba(4, 120, 87, 0.08)); border-color: rgba(52, 211, 153, 0.26); color: #6EE7B7; }
-.service-card__icon--orange { background: linear-gradient(135deg, rgba(251, 146, 60, 0.2), rgba(154, 52, 18, 0.08)); border-color: rgba(251, 146, 60, 0.26); color: #FDBA74; }
-.service-card__icon svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
-.service-card h3 { font-size: 18.5px; margin-bottom: 10px; }
+.service-card__icon svg,
+.why-card__icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.service-card h3 { font-size: 18.5px; }
 .service-card p { color: var(--muted); font-size: 13.5px; line-height: 1.75; }
 .service-card ul { display: grid; gap: 8px; margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--border-soft); }
 .service-card ul li { position: relative; padding-left: 20px; color: #CBD5E1; font-size: 12.5px; }
@@ -944,12 +945,7 @@ button { cursor: pointer; }
 .why__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
 .why-card { padding: 28px 24px; border: 1px solid var(--border-soft); border-radius: var(--radius); background: linear-gradient(160deg, rgba(30, 41, 59, 0.55), rgba(15, 23, 42, 0.25)); transition: transform 0.3s var(--ease), border-color 0.3s; }
 .why-card:hover { transform: translateY(-6px); border-color: var(--border-glow); }
-.why-card__icon { display: grid; place-items: center; width: 44px; height: 44px; margin-bottom: 18px; border-radius: 13px; background: rgba(124, 58, 237, 0.18); border: 1px solid rgba(124, 58, 237, 0.3); color: var(--highlight); }
-.why-card__icon--blue { background: rgba(59, 130, 246, 0.16); border-color: rgba(96, 165, 250, 0.3); color: #93C5FD; }
-.why-card__icon--pink { background: rgba(244, 114, 182, 0.16); border-color: rgba(244, 114, 182, 0.28); color: #F9A8D4; }
-.why-card__icon--green { background: rgba(52, 211, 153, 0.16); border-color: rgba(52, 211, 153, 0.28); color: #6EE7B7; }
-.why-card__icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
-.why-card h3 { font-size: 16px; margin-bottom: 9px; }
+.why-card h3 { font-size: 16px; }
 .why-card p { color: var(--muted); font-size: 12.5px; line-height: 1.75; }
 
 /* --------------------------------------------------------------------------
@@ -991,6 +987,7 @@ button { cursor: pointer; }
 .price-card:hover { transform: translateY(-6px); border-color: var(--border-glow); }
 .price-card--featured { border-color: rgba(124, 58, 237, 0.6); background: linear-gradient(160deg, rgba(124, 58, 237, 0.16), rgba(30, 41, 59, 0.5)); box-shadow: 0 26px 65px -34px rgba(124, 58, 237, 0.9); }
 .price-card__ribbon { position: absolute; top: 0; left: 50%; transform: translate(-50%, -50%); padding: 5px 14px; border-radius: 999px; background: linear-gradient(90deg, #7C3AED, #A78BFA); color: #fff; font-size: 10px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; white-space: nowrap; box-shadow: 0 8px 20px -10px rgba(124, 58, 237, 0.9); }
+.price-card__ribbon--starter { border: 1px solid rgba(167, 139, 250, 0.24); background: rgba(15, 23, 42, 0.95); color: var(--highlight); box-shadow: none; }
 .price-card h3 { font-size: 20px; }
 .price-card header p { margin-top: 6px; color: var(--muted); font-size: 12.5px; min-height: 40px; }
 .price-card__price { margin: 20px 0 6px; font-family: "Space Grotesk", sans-serif; font-size: 30px; font-weight: 700; letter-spacing: -0.04em; }
@@ -1053,14 +1050,12 @@ button { cursor: pointer; }
   width: 44px;
   height: 44px;
   flex-shrink: 0;
-  border: 1px solid var(--border-soft);
-  border-radius: 13px;
-  background: rgba(148, 163, 184, 0.06);
+  border: 1px solid rgba(167, 139, 250, 0.24);
+  border-radius: 12px;
+  background: rgba(124, 58, 237, 0.12);
+  color: var(--highlight);
 }
 .contact__icon svg { width: 21px; height: 21px; }
-.contact__icon--wa { border-color: rgba(37, 211, 102, 0.28); background: rgba(37, 211, 102, 0.1); color: #25D366; }
-.contact__icon--mail { border-color: rgba(196, 181, 253, 0.3); background: rgba(124, 58, 237, 0.12); color: var(--highlight); }
-.contact__icon--ig { border-color: rgba(228, 64, 95, 0.28); background: rgba(228, 64, 95, 0.1); color: #E4405F; }
 .contact__detail-text { min-width: 0; }
 .contact__details small { display: block; color: var(--muted-dim); font-size: 11px; }
 .contact__details strong,
@@ -1112,10 +1107,8 @@ button { cursor: pointer; }
 }
 .social-chip a { display: grid; place-items: center; width: auto; height: auto; border: 0; background: none; color: inherit; }
 .social-chip svg { width: 18px; height: 18px; }
-.social-chip--instagram.is-linked a { color: #E4405F; }
-.social-chip.is-linked { cursor: pointer; }
+.social-chip.is-linked { cursor: pointer; color: var(--highlight); }
 .social-chip.is-linked:hover { border-color: var(--accent-2); color: #fff; background: rgba(124, 58, 237, 0.18); transform: translateY(-3px); }
-.social-chip--instagram.is-linked:hover a { color: #F56079; }
 
 /* Notifikasi ringan saat nomor WhatsApp belum dikonfigurasi */
 .toast {

@@ -26,7 +26,7 @@
   const SITE_CONFIG = {
     email: "farajmuafaa@gmail.com",
 
-    // URL lengkap (https://...). Kosongkan jika akun belum tersedia.
+    // URL lengkap (https://instagram.com/zenvoradigital.id/). Kosongkan jika akun belum tersedia.
     instagram: "https://instagram.com/zenvoradigital.id"
   };
 
