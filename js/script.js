@@ -48,8 +48,7 @@
     package: (pkg, hosting, price) => {
       const hostingText = {
         no: "tanpa Hosting",
-        with: "dengan Hosting by Netlify",
-        domain: "dengan Hosting by Netlify dan Custom Domain"
+        domain: "dengan Hosting and Free Domain/year"
       }[hosting] || "tanpa Hosting";
       const closing = pkg === "Professional"
         ? "Saya ingin mengetahui detail layanan dan proses pengerjaannya."

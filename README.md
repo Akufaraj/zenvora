@@ -45,16 +45,16 @@ Semua CTA WhatsApp memakai satu helper `buildWhatsAppUrl()` dan pesan yang diatu
 | --- | --- |
 | Navbar, Hero, Contact | `Halo Zenvora Digital, saya ingin berkonsultasi mengenai kebutuhan layanan digital.` |
 | Kartu layanan | `Halo Zenvora Digital, saya ingin berkonsultasi mengenai layanan <nama layanan>.` |
-| Pilih Paket Basic / Professional | Nama paket, opsi hosting (tanpa hosting / By Netlify / dengan custom domain), dan harga diskon sesuai pilihan. |
+| Pilih Paket Basic / Professional | Nama paket, opsi hosting (tanpa hosting / Hosting and Free Domain/year), dan harga diskon sesuai pilihan. |
 | Konsultasi Custom | `Halo Zenvora Digital, saya ingin berkonsultasi mengenai kebutuhan custom digital solution.` |
 
 ## Pricing & opsi hosting
 
-- Basic (free maintenance 3 bulan): ~~Rp299.000~~ **Rp249.000** (No Hosting) / ~~Rp499.000~~ **Rp449.000** (With Hosting by Netlify) / **Rp599.000** (With Hosting and Custom Domain)
-- Professional (free maintenance 1 tahun): ~~Rp599.000~~ **Rp549.000** (No Hosting) / ~~Rp799.000~~ **Rp749.000** (With Hosting by Netlify) / **Rp999.000** (With Hosting and Custom Domain)
+- Basic: ~~Rp499.000~~ **Rp349.000** (No Hosting) / ~~Rp1.799.000~~ **Rp749.000** (Hosting and Free Domain/year) — perpanjangan Rp399.000/tahun
+- Professional: ~~Rp799.000~~ **Rp649.000** (No Hosting) / ~~Rp1.999.000~~ **Rp999.000** (Hosting and Free Domain/year) — perpanjangan Rp449.000/tahun
 - Custom Solution: **Custom Pricing** — termasuk free domain dan free maintenance 1 tahun
 
-Harga lama ditampilkan tercoret sebagai penanda diskon. Klik opsi hosting pada kartu harga untuk mengubah pesan WhatsApp yang dikirim tombol CTA. Harga final (setelah diskon) dibaca dari atribut `data-price` pada `.hosting-option` dan tombol `.wa-link` di `index.html`, sehingga pesan WhatsApp selalu memakai harga aktif. Spesifikasi dan durasi hosting tidak ditentukan di halaman — dibahas saat konsultasi.
+Harga lama ditampilkan tercoret sebagai penanda diskon. Klik opsi hosting pada kartu harga untuk mengubah pesan WhatsApp yang dikirim tombol CTA. Harga final (setelah diskon) dibaca dari atribut `data-price` pada `.hosting-option` dan tombol `.wa-link` di `index.html`, sehingga pesan WhatsApp selalu memakai harga aktif. Rincian spesifikasi hosting dibahas saat konsultasi.
 
 ## Portfolio
 
